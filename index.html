@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#09090d" />
+  <meta name="description" content="SERN. — Creating. Exploring. Becoming. A personal digital space for technology, video and music." />
+  <title>SERN. — Personal Digital Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-identity="sern">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="wordmark" id="wordmark" href="#home" aria-label="SERN home">SERN<span>.</span></a>
+    <div class="identity-switch" role="group" aria-label="Choose creative identity">
+      <button class="identity-option is-active" type="button" data-identity-choice="sern" aria-pressed="true">SERN<span>.</span></button>
+      <span class="switch-divider" aria-hidden="true">/</span>
+      <button class="identity-option" type="button" data-identity-choice="aonoe" aria-pressed="false">AONOe<span>.</span></button>
+      <span class="switch-indicator" aria-hidden="true"></span>
+    </div>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#creative" data-i18n="navCreative">Creative</a>
+      <a href="#technology" data-i18n="navFocus">Focus</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch language">VI</button>
+      <a class="availability" href="#contact"><span></span><span data-i18n="available">Open to connect</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">INDEPENDENT CREATOR & TECHNOLOGY ENTHUSIAST</span></p>
+        <h1 data-i18n="heroTitle">Creating<br>my own <em>world.</em></h1>
+        <p class="hero-intro" data-i18n="heroIntro">A personal space where technology, music and visual stories come together. Always learning, always building.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#creative"><span data-i18n="exploreWork">Explore my work</span><span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about"><span data-i18n="moreAbout">More about me</span><span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Abstract identity artwork">
+        <div class="visual-grid"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="core"><span id="coreMark">S.</span></div>
+        <div class="visual-label label-top" data-i18n="visualTop">PERSONAL ARCHIVE / 001</div>
+        <div class="visual-label label-bottom" data-i18n="visualBottom">OSAKA, JP · ONLINE</div>
+        <div class="cross cross-a">+</div><div class="cross cross-b">+</div>
+        <div class="visual-coordinate">34°41' N<br>135°30' E</div>
+      </div>
+      <div class="hero-foot"><span data-i18n="heroFootLeft">© 2026 SERN.</span><span data-i18n="scrollExplore">SCROLL TO EXPLORE</span><span>JAPAN / ONLINE</span></div>
+    </section>
+
+    <section class="about section-wrap section-block" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / <span data-i18n="aboutLabel">THE PERSON</span></p><span class="section-index" data-i18n="aboutIndex">ABOUT</span></div>
+      <div class="about-grid reveal">
+        <h2 data-i18n="aboutTitle">Curious by nature.<br><em>Driven by creation.</em></h2>
+        <div class="about-body"><p data-i18n="aboutText">I'm Sern — a student exploring system engineering, a creator documenting everyday experiences, and a music producer learning to turn ideas into sound.</p><p data-i18n="aboutText2">This website is my corner of the internet: a growing collection of things I make, things I learn, and places I go.</p><span class="signature" data-i18n="signature">Nice to meet you<span>.</span></span></div>
+      </div>
+      <div class="pill-row"><span data-i18n="pillOne">01 — LEARN</span><span data-i18n="pillTwo">02 — CREATE</span><span data-i18n="pillThree">03 — EXPLORE</span><span data-i18n="pillFour">04 — REPEAT</span></div>
+    </section>
+
+    <section class="creative section-wrap section-block" id="creative">
+      <div class="section-heading"><p class="eyebrow">02 / <span data-i18n="creativeLabel">MADE WITH CURIOSITY</span></p><span class="section-index" data-i18n="creativeIndex">SELECTED WORK</span></div>
+      <div class="section-title-row reveal"><h2 data-i18n="creativeTitle">Stories, sounds<br>& <em>everything between.</em></h2><p data-i18n="creativeIntro">Different mediums, one intention: make something worth remembering.</p></div>
+      <div class="creative-grid">
+        <article class="feature-card youtube-card reveal">
+          <div class="card-art art-video"><div class="art-top"><span data-i18n="videoArtTop">VIDEO / JOURNAL</span><span>01</span></div><div class="play-mark">▶</div><div class="art-bottom">SERN<span>.</span></div><div class="art-orbit"></div></div>
+          <div class="card-meta"><div><p class="card-kicker" data-i18n="videoKicker">YOUTUBE · VIDEO CREATION</p><h3 data-i18n="videoTitle">SERN.</h3><p data-i18n="youtubeDesc">Unboxings, technology, everyday life and memories worth keeping.</p></div><a class="round-link" href="https://www.youtube.com/" target="_blank" rel="noreferrer" aria-label="Visit YouTube">↗</a></div>
+        </article>
+        <article class="feature-card music-card reveal">
+          <div class="card-art art-music"><div class="art-top"><span data-i18n="musicArtTop">AUDIO / EXPERIMENT</span><span>02</span></div><div class="sound-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="music-name">AONOe<span>.</span></div><div class="art-bottom" data-i18n="musicArtBottom">SOUND IN PROGRESS</div></div>
+          <div class="card-meta"><div><p class="card-kicker" data-i18n="musicKicker">MUSIC PRODUCTION</p><h3 data-i18n="musicTitle">AONOe.</h3><p data-i18n="musicDesc">A space for melodies, moods and sounds still finding their shape.</p></div><a class="round-link" href="https://www.youtube.com/" target="_blank" rel="noreferrer" aria-label="Explore music">↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="technology section-wrap section-block" id="technology">
+      <div class="section-heading"><p class="eyebrow">03 / <span data-i18n="focusLabel">CURRENTLY EXPLORING</span></p><span class="section-index" data-i18n="focusIndex">FOCUS</span></div>
+      <div class="tech-layout reveal"><div><h2 data-i18n="focusTitle">Understanding<br>how things <em>work.</em></h2><p class="tech-intro" data-i18n="focusIntro">Currently exploring system engineering, software development and the ideas behind the interfaces we use every day.</p><a class="text-link" href="#contact"><span data-i18n="talkProjects">Let's talk projects</span><span>↗</span></a></div>
+        <div class="tech-list"><div class="tech-item"><span class="tech-number">01</span><div><h3 data-i18n="focusOneTitle">System Engineering</h3><p data-i18n="focusOne">Learning the foundations of systems, networks and software.</p></div><span class="tech-arrow">↗</span></div><div class="tech-item"><span class="tech-number">02</span><div><h3 data-i18n="focusTwoTitle">Software & Development</h3><p data-i18n="focusTwo">Building small tools and learning through hands-on projects.</p></div><span class="tech-arrow">↗</span></div><div class="tech-item"><span class="tech-number">03</span><div><h3 data-i18n="focusThreeTitle">Creative Technology</h3><p data-i18n="focusThree">Exploring the intersection of code, media and sound.</p></div><span class="tech-arrow">↗</span></div></div>
+      </div>
+    </section>
+
+    <section class="journal section-wrap section-block">
+      <div class="section-heading"><p class="eyebrow">04 / <span data-i18n="journalLabel">NOTES FROM THE JOURNEY</span></p><span class="section-index">JOURNAL</span></div>
+      <div class="journal-row reveal"><h2 data-i18n="journalTitle">Still in the<br><em>making.</em></h2><p data-i18n="journalText">Not everything needs to be finished to be worth documenting. This space will grow as I do.</p><span class="journal-stamp" data-i18n="journalStamp">TO BE<br>CONTINUED<span>…</span></span></div>
+    </section>
+
+    <section class="contact section-wrap section-block" id="contact"><div class="contact-panel reveal"><p class="eyebrow">05 / <span data-i18n="contactEyebrow">GET IN TOUCH</span></p><h2 data-i18n="contactTitle">Have something<br>in <em>mind?</em></h2><p data-i18n="contactText">For collaborations, conversations or just saying hello — my inbox is open.</p><a class="button button-primary" href="mailto:hello@example.com"><span data-i18n="sayHello">Say hello</span><span>↗</span></a><span class="contact-note" data-i18n="replaceEmail">Replace the sample email with your real contact address.</span></div></section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="wordmark footer-mark" href="#home">SERN<span>.</span></a><p data-i18n="footerLine">Made with curiosity, somewhere in Japan.</p><a href="#home" class="back-top" data-i18n="backTop">BACK TO TOP ↑</a><span class="copyright" data-i18n="copyright">© 2026 SERN. ALL RIGHTS RESERVED.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
