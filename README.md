@@ -12,18 +12,18 @@ No Node.js, package installation, build step, or backend is required.
 
 ## Identity switch
 
-Use the SERN. / AONOe. switch in the top navigation. Each identity has its own copy, accent gradient, page title, and saved preference. The selected identity and language are remembered in the browser's local storage.
+Use the SERN. / AONOe. switch in the top navigation. Each identity has its own copy, color mood, page title, and saved preference. The overall design uses a wider multi-color spectrum rather than a single accent color. The selected identity and language are remembered in the browser's local storage.
 
-- SERN.: crimson / warm red accent; technology, video and everyday creative work.
-- AONOe.: electric blue / violet accent; music production, sound and visual direction.
+- SERN.: warm coral, amber, mint, sky blue and violet accents; technology, video and everyday creative work.
+- AONOe.: violet, cyan, blue, rose and soft aqua accents; music production, sound and visual direction.
 
 ## Customize before publishing
 
-Search in `index.html` for:
-- `https://www.youtube.com/` — replace with the real SERN. and AONOe. channel / music links.
-- `hello@example.com` — replace with a public contact email.
+The website is already connected to the current channels:
+- SERN.: https://www.youtube.com/@sernwithadotofficial
+- AONOe.: https://www.youtube.com/@Aonoeofficial
 
-Edit text in `script.js` inside the `copy` object. Edit colors, spacing and motion in `styles.css`.
+There is no email placeholder. The contact section links to both YouTube channels. Edit text in `script.js` inside the `copy` object. Edit colors, spacing and motion in `styles.css`.
 
 ## Deploy for free with Cloudflare Pages
 
@@ -43,4 +43,4 @@ The page includes keyboard-operable identity and language buttons, semantic navi
 
 ## Notes
 
-This is a static website. It does not include a database, CMS, analytics, or server-side contact form. The sample links and email must be replaced before publishing.
+This is a static website. It does not include a database, CMS, analytics, or server-side contact form. The site is ready to publish with the supplied YouTube links. Add a public contact email later if you want one.
